@@ -1,5 +1,5 @@
-This package contains a collection of libraries that I collected in the wild, improved or re-created myself. Some can be very specialized while others can be more flexible. The main page of this project contains the credits for each library, when applicable.
+This project is a collection of libraries/modules for Unity with the intention of making your game development journey a little easier.
 
-Each library is contained in their own Assembly Definition with no reference with each other (Common being the only exception). This means you can just grab the library you need and delete the others with no issues.
+Each module is self-contained in their own Assembly Definition with no reference to each other unless explicitly defined.
 
-The Samples can help you understand better how these libraries work, otherwise this wiki will also contain some information.
+The code is well documented for easy implementation, the samples demonstrate the most common use cases, and this wiki contains more in-depth info on how each module work.
