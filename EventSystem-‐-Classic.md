@@ -17,8 +17,8 @@ Used as a component in a GameObject, it acts as a middle-agent that can fire the
 The global manager, can be referenced directly or by component managers.
 
 # IEventArgs
-Prefer the use of read-only Structs when creating event args types.
+The main inteface used to create custom events.
 
-Only use classes when really necessary, as they can create a lot of work for the GC system, specially in events called in high frequencies.
+For better performance and good practices, create events using read-only Structs. Only use Classes when really necessary, as they can create a lot of work for the GC system, specially in events called in hot paths.
 
-As a good practice, prefer the use of **IEventArgsWithSender** to always send a reference of the sender to the listener, it's specially useful for debugging purposes or creating dynamic connections between objects.
+As another good practice, prefer the use of **IEventArgsWithSender** to always send a reference of the sender to the listener, it's specially useful for debugging purposes or creating dynamic connections between objects.
