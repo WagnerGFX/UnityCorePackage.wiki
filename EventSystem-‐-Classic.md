@@ -5,7 +5,7 @@ Subscribe/Unsubscribe listeners and fires events.
 
 All managers prevent duplication when subscribing listeners and errors when unsubscribing them.
 
->⚠ But there is no way to check for dead listeners, so always unsubscribe during **OnDestroy()** and/or **OnDisable()**
+>⚠ But there is no way to check for dead listeners, so always unsubscribe during `OnDestroy()` and/or `OnDisable()`
 
 ## Object
 The core component for every manager, can be used as a standalone object to register listeners and fire events.
@@ -21,4 +21,4 @@ The main inteface used to create custom events.
 
 For better performance and good practices, create events using read-only Structs. Only use Classes when really necessary, as they can create a lot of work for the GC system, specially in events called in hot paths.
 
-As another good practice, prefer the use of **IEventArgsWithSender** to always send a reference of the sender to the listener, it's specially useful for debugging purposes or creating dynamic connections between objects.
+As another good practice, prefer the use of `IEventArgsWithSender` to always send a reference of the sender to the listener, it's specially useful for debugging purposes or creating dynamic connections between objects.
