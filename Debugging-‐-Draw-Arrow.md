@@ -1,4 +1,4 @@
-Draws an arrow made of lines using either Gizmos or Debug.Draw.
+Draws an arrow made of lines using either `Gizmos` or `Debug.Draw`.
 
 Arrows can be drawn based on origin/destination or origin/direction. When using direction, the magnitude will be used as the arrow's length.
 
